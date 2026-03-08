@@ -1,0 +1,2 @@
+# Dependances du projet
+# Aucune dependance externe requise - utilise uniquement la bibliotheque standard Python 3.11
